@@ -3,7 +3,7 @@
 import os
 
 ENTRY = (
-    "Stir 100g coarse coffee into 800g cold water (1:8); cover, steep 16h "
+    "Stir 100g coarse-ground coffee into 800g cold water (1:8); steep 16h "
     "in fridge, strain. Dilute 1:1 with cold water. Secret: never squeeze "
     "the grounds—it forces out bitterness."
 )
